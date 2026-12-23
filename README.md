@@ -123,6 +123,8 @@ uv venv -p 3.12 .venv && uv pip install -p .venv -e ".[dev]"
   cancel/replace, no `ResetSeqNumFlag`, no encryption, one session per broker.
 - **State lives in memory.** A dropped connection is covered; a crashed process is not. A real engine
   writes sequence numbers and sent messages to disk so that a restart can resume the session.
+  [breakfix](https://github.com/Saiharshaa/breakfix) does that part: an exchange in C++ that writes to a
+  journal before it answers, and a simulator that crashes it at random.
 - **Replaying orders is treated as correct.** Here the robust client replays orders that were sent
   while the line was down. In production a stale order replayed minutes later can be worse than a
   lost one, so many firms gap-fill orders and cancel them internally. That policy is not modelled.
