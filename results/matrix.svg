@@ -1,0 +1,211 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1038' height='582' viewBox='0 0 1038 582' role='img' aria-label='Certification results: runs passed for each fault scenario and client profile'>
+<rect width='1038' height='582' fill='#ffffff'/>
+<text x='16' y='26' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='15' font-weight='600' fill='#0b0b0b'>Which safeguard does each fault need?</text>
+<text x='16' y='46' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#5f5f5f'>Runs passed, per fault (rows) and per client with one safeguard removed (columns)</text>
+<text x='242.0' y='74' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>robust</text>
+<text x='242.0' y='88' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'></text>
+<text x='346.0' y='74' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>no gap</text>
+<text x='346.0' y='88' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>detection</text>
+<text x='450.0' y='74' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>no possdup</text>
+<text x='450.0' y='88' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>filter</text>
+<text x='554.0' y='74' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>no execid</text>
+<text x='554.0' y='88' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>dedupe</text>
+<text x='658.0' y='74' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>no dedupe</text>
+<text x='658.0' y='88' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>at all</text>
+<text x='762.0' y='74' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>resets seq</text>
+<text x='762.0' y='88' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>on reconnect</text>
+<text x='866.0' y='74' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>no heartbeat</text>
+<text x='866.0' y='88' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>watchdog</text>
+<text x='970.0' y='74' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>gap fills</text>
+<text x='970.0' y='88' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#0b0b0b'>everything</text>
+<text x='180' y='120.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>clean</text>
+<g><title>clean / robust: 10 of 10 passed</title><rect x='191.0' y='97.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='120.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>clean / no_gap_detection: 10 of 10 passed</title><rect x='295.0' y='97.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='346.0' y='120.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>clean / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='97.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='120.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>clean / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='97.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='120.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>clean / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='97.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='120.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>clean / resets_seq_on_reconnect: 10 of 10 passed</title><rect x='711.0' y='97.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='762.0' y='120.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>clean / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='97.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='120.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>clean / gap_fills_everything: 10 of 10 passed</title><rect x='919.0' y='97.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='970.0' y='120.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<text x='180' y='160.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>tcp fragmentation</text>
+<g><title>tcp_fragmentation / robust: 10 of 10 passed</title><rect x='191.0' y='137.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='160.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>tcp_fragmentation / no_gap_detection: 10 of 10 passed</title><rect x='295.0' y='137.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='346.0' y='160.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>tcp_fragmentation / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='137.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='160.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>tcp_fragmentation / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='137.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='160.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>tcp_fragmentation / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='137.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='160.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>tcp_fragmentation / resets_seq_on_reconnect: 10 of 10 passed</title><rect x='711.0' y='137.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='762.0' y='160.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>tcp_fragmentation / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='137.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='160.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>tcp_fragmentation / gap_fills_everything: 10 of 10 passed</title><rect x='919.0' y='137.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='970.0' y='160.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<text x='180' y='200.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>latency jitter</text>
+<g><title>latency_jitter / robust: 10 of 10 passed</title><rect x='191.0' y='177.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='200.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>latency_jitter / no_gap_detection: 10 of 10 passed</title><rect x='295.0' y='177.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='346.0' y='200.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>latency_jitter / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='177.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='200.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>latency_jitter / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='177.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='200.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>latency_jitter / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='177.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='200.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>latency_jitter / resets_seq_on_reconnect: 10 of 10 passed</title><rect x='711.0' y='177.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='762.0' y='200.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>latency_jitter / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='177.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='200.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>latency_jitter / gap_fills_everything: 10 of 10 passed</title><rect x='919.0' y='177.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='970.0' y='200.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<text x='180' y='240.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>drop exec report</text>
+<g><title>drop_exec_report / robust: 10 of 10 passed</title><rect x='191.0' y='217.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='240.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_exec_report / no_gap_detection: 0 of 10 passed; missed fills</title><rect x='295.0' y='217.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='346.0' y='233' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='346.0' y='247' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>missed fills</text></g>
+<g><title>drop_exec_report / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='217.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='240.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_exec_report / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='217.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='240.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_exec_report / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='217.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='240.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_exec_report / resets_seq_on_reconnect: 10 of 10 passed</title><rect x='711.0' y='217.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='762.0' y='240.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_exec_report / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='217.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='240.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_exec_report / gap_fills_everything: 10 of 10 passed</title><rect x='919.0' y='217.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='970.0' y='240.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<text x='180' y='280.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>garbled exec report</text>
+<g><title>garbled_exec_report / robust: 10 of 10 passed</title><rect x='191.0' y='257.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='280.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>garbled_exec_report / no_gap_detection: 0 of 10 passed; missed fills</title><rect x='295.0' y='257.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='346.0' y='273' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='346.0' y='287' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>missed fills</text></g>
+<g><title>garbled_exec_report / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='257.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='280.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>garbled_exec_report / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='257.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='280.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>garbled_exec_report / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='257.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='280.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>garbled_exec_report / resets_seq_on_reconnect: 10 of 10 passed</title><rect x='711.0' y='257.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='762.0' y='280.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>garbled_exec_report / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='257.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='280.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>garbled_exec_report / gap_fills_everything: 10 of 10 passed</title><rect x='919.0' y='257.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='970.0' y='280.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<text x='180' y='320.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>drop during resend</text>
+<g><title>drop_during_resend / robust: 10 of 10 passed</title><rect x='191.0' y='297.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='320.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_during_resend / no_gap_detection: 0 of 10 passed; missed fills</title><rect x='295.0' y='297.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='346.0' y='313' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='346.0' y='327' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>missed fills</text></g>
+<g><title>drop_during_resend / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='297.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='320.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_during_resend / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='297.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='320.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_during_resend / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='297.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='320.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_during_resend / resets_seq_on_reconnect: 10 of 10 passed</title><rect x='711.0' y='297.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='762.0' y='320.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_during_resend / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='297.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='320.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>drop_during_resend / gap_fills_everything: 10 of 10 passed</title><rect x='919.0' y='297.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='970.0' y='320.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<text x='180' y='360.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>duplicate exec report</text>
+<g><title>duplicate_exec_report / robust: 10 of 10 passed</title><rect x='191.0' y='337.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='360.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>duplicate_exec_report / no_gap_detection: 10 of 10 passed</title><rect x='295.0' y='337.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='346.0' y='360.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>duplicate_exec_report / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='337.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='360.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>duplicate_exec_report / no_execid_dedupe: 0 of 10 passed; fills booked twice</title><rect x='503.0' y='337.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='554.0' y='353' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='554.0' y='367' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>booked twice</text></g>
+<g><title>duplicate_exec_report / no_dedupe_at_all: 0 of 10 passed; fills booked twice</title><rect x='607.0' y='337.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='658.0' y='353' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='658.0' y='367' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>booked twice</text></g>
+<g><title>duplicate_exec_report / resets_seq_on_reconnect: 10 of 10 passed</title><rect x='711.0' y='337.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='762.0' y='360.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>duplicate_exec_report / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='337.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='360.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>duplicate_exec_report / gap_fills_everything: 10 of 10 passed</title><rect x='919.0' y='337.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='970.0' y='360.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<text x='180' y='400.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>possdup replay</text>
+<g><title>possdup_replay / robust: 10 of 10 passed</title><rect x='191.0' y='377.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='400.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>possdup_replay / no_gap_detection: 10 of 10 passed</title><rect x='295.0' y='377.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='346.0' y='400.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>possdup_replay / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='377.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='400.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>possdup_replay / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='377.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='400.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>possdup_replay / no_dedupe_at_all: 0 of 10 passed; fills booked twice</title><rect x='607.0' y='377.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='658.0' y='393' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='658.0' y='407' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>booked twice</text></g>
+<g><title>possdup_replay / resets_seq_on_reconnect: 10 of 10 passed</title><rect x='711.0' y='377.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='762.0' y='400.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>possdup_replay / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='377.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='400.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>possdup_replay / gap_fills_everything: 10 of 10 passed</title><rect x='919.0' y='377.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='970.0' y='400.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<text x='180' y='440.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>disconnect mid fills</text>
+<g><title>disconnect_mid_fills / robust: 10 of 10 passed</title><rect x='191.0' y='417.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='440.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>disconnect_mid_fills / no_gap_detection: 0 of 10 passed; missed fills</title><rect x='295.0' y='417.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='346.0' y='433' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='346.0' y='447' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>missed fills</text></g>
+<g><title>disconnect_mid_fills / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='417.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='440.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>disconnect_mid_fills / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='417.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='440.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>disconnect_mid_fills / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='417.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='440.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>disconnect_mid_fills / resets_seq_on_reconnect: 0 of 10 passed; session down</title><rect x='711.0' y='417.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='762.0' y='433' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='762.0' y='447' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>session down</text></g>
+<g><title>disconnect_mid_fills / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='417.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='440.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>disconnect_mid_fills / gap_fills_everything: 0 of 10 passed; order status wrong</title><rect x='919.0' y='417.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='970.0' y='433' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='970.0' y='447' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>status wrong</text></g>
+<text x='180' y='480.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>client orders lost</text>
+<g><title>client_orders_lost / robust: 10 of 10 passed</title><rect x='191.0' y='457.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='480.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>client_orders_lost / no_gap_detection: 9 of 10 passed; missed fills</title><rect x='295.0' y='457.0' width='102' height='38' rx='4' fill='#fbb315'/>
+<text x='346.0' y='473' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#0b0b0b'>9/10</text><text x='346.0' y='487' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#0b0b0b'>missed fills</text></g>
+<g><title>client_orders_lost / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='457.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='480.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>client_orders_lost / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='457.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='480.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>client_orders_lost / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='457.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='480.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>client_orders_lost / resets_seq_on_reconnect: 0 of 10 passed; session down</title><rect x='711.0' y='457.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='762.0' y='473' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='762.0' y='487' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>session down</text></g>
+<g><title>client_orders_lost / no_heartbeat_watchdog: 10 of 10 passed</title><rect x='815.0' y='457.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='866.0' y='480.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>client_orders_lost / gap_fills_everything: 0 of 10 passed; order status wrong</title><rect x='919.0' y='457.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='970.0' y='473' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='970.0' y='487' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>status wrong</text></g>
+<text x='180' y='520.0' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b'>silent stall</text>
+<g><title>silent_stall / robust: 10 of 10 passed</title><rect x='191.0' y='497.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='242.0' y='520.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>silent_stall / no_gap_detection: 0 of 10 passed; missed fills</title><rect x='295.0' y='497.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='346.0' y='513' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='346.0' y='527' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>missed fills</text></g>
+<g><title>silent_stall / no_possdup_filter: 10 of 10 passed</title><rect x='399.0' y='497.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='450.0' y='520.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>silent_stall / no_execid_dedupe: 10 of 10 passed</title><rect x='503.0' y='497.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='554.0' y='520.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>silent_stall / no_dedupe_at_all: 10 of 10 passed</title><rect x='607.0' y='497.0' width='102' height='38' rx='4' fill='#0aac23'/>
+<text x='658.0' y='520.0' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10003; 10/10</text></g>
+<g><title>silent_stall / resets_seq_on_reconnect: 0 of 10 passed; session down</title><rect x='711.0' y='497.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='762.0' y='513' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='762.0' y='527' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>session down</text></g>
+<g><title>silent_stall / no_heartbeat_watchdog: 0 of 10 passed; session down</title><rect x='815.0' y='497.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='866.0' y='513' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='866.0' y='527' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>session down</text></g>
+<g><title>silent_stall / gap_fills_everything: 0 of 10 passed; order status wrong</title><rect x='919.0' y='497.0' width='102' height='38' rx='4' fill='#dc3c3d'/>
+<text x='970.0' y='513' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='600' fill='#ffffff'>&#10005; 0/10</text><text x='970.0' y='527' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#ffffff'>status wrong</text></g>
+<rect x='190' y='552' width='12' height='12' rx='3' fill='#0aac23'/><text x='208' y='562' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#5f5f5f'>every run passed</text>
+<rect x='340' y='552' width='12' height='12' rx='3' fill='#fbb315'/><text x='358' y='562' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#5f5f5f'>some runs failed</text>
+<rect x='490' y='552' width='12' height='12' rx='3' fill='#dc3c3d'/><text x='508' y='562' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#5f5f5f'>every run failed</text>
+</svg>

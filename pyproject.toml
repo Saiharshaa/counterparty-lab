@@ -1,0 +1,22 @@
+[project]
+name = "counterparty-lab"
+version = "0.1.0"
+description = "FIX session engine, broker simulator, chaos proxy and a certification suite for counterparty connectivity"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+cplab = "cplab.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["cplab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
