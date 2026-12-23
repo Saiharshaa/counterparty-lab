@@ -1,5 +1,7 @@
 # counterparty-lab
 
+[![ci](https://github.com/Saiharshaa/counterparty-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Saiharshaa/counterparty-lab/actions/workflows/ci.yml)
+
 When a trading firm connects to a broker, the two sides talk FIX over a TCP connection that will,
 sooner or later, drop a message, repeat one, or go quiet. The protocol has a safeguard for each of
 these. This project measures what each safeguard is for, by taking them away one at a time.
